@@ -1,0 +1,7 @@
+cell_line,statistic,value
+MCF7,estimate,0.189613113
+A549,estimate,0.33002204740000002
+VCaP,estimate,0.1011216348
+MCF7,null_95th_percentile,0.014070475000000001
+A549,null_95th_percentile,0.035131726150000001
+VCaP,null_95th_percentile,0.019784703340000001

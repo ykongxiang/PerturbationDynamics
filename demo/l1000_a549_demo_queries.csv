@@ -1,0 +1,7 @@
+dataset,task,readout,method,stratum,time_h,parent_id,pert_id,drug_name
+L1000,demo,forward-looking,Kairos,A549_48h,48.0,P_Q00,BRD-K91966436,daunorubicin
+L1000,demo,forward-looking,Kairos,A549_48h,48.0,P_Q01,BRD-K21680192,mitoxantrone
+L1000,demo,forward-looking,Kairos,A549_48h,48.0,P_Q02,BRD-K05104363,PD-184352
+L1000,demo,forward-looking,Kairos,A549_48h,48.0,P_Q03,BRD-K77908580,entinostat
+L1000,demo,forward-looking,Kairos,A549_48h,48.0,P_Q04,BRD-K13662825,dinaciclib
+L1000,demo,forward-looking,Kairos,A549_48h,48.0,P_Q05,BRD-K13390322,AT-7519

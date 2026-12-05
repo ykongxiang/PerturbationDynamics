@@ -1,0 +1,91 @@
+statistic,method,value,sd,programme_module
+mean,Kairos,0.68331573669412304,0.089611846862821906,
+observation,Kairos,0.59550592281125103,,CDK inhibitors → E2F targets
+observation,Kairos,0.65428841991342002,,GR agonists → TSC22D3
+observation,Kairos,0.78629864451885001,,HDAC inhibitors → estrogen-early
+observation,Kairos,0.60813492063492103,,HMGCR inhibitors → SREBP2 targets
+observation,Kairos,0.76190476190476197,,HSP90 inhibitors → HSF1 targets
+observation,Kairos,0.69156959378733596,,MEK inhibitors → MPAS
+observation,Kairos,0.69955905056711498,,Topo/MDM2 inhibitors → G2/M
+observation,Kairos,0.548179740742465,,Topo/MDM2 inhibitors → p53 targets
+observation,Kairos,0.80440057536699106,,mTOR inhibitors → ATF4 targets
+mean,LinearTime,0.64646943469108564,0.11861665032057531,
+observation,LinearTime,0.73973920262342396,,CDK inhibitors → E2F targets
+observation,LinearTime,0.68985690235690234,,GR agonists → TSC22D3
+observation,LinearTime,0.76116607937925673,,HDAC inhibitors → estrogen-early
+observation,LinearTime,0.48412698412698407,,HMGCR inhibitors → SREBP2 targets
+observation,LinearTime,0.48412698412698407,,HSP90 inhibitors → HSF1 targets
+observation,LinearTime,0.82152991124765318,,MEK inhibitors → MPAS
+observation,LinearTime,0.64868372451257761,,Topo/MDM2 inhibitors → G2/M
+observation,LinearTime,0.5999228933816747,,Topo/MDM2 inhibitors → p53 targets
+observation,LinearTime,0.58907223046431412,,mTOR inhibitors → ATF4 targets
+mean,STATE,0.56943691938483199,0.16979263496298999,
+observation,STATE,0.55087173328720496,,CDK inhibitors → E2F targets
+observation,STATE,0.64417989417989396,,GR agonists → TSC22D3
+observation,STATE,0.57560636589189396,,HDAC inhibitors → estrogen-early
+observation,STATE,0.536210317460317,,HMGCR inhibitors → SREBP2 targets
+observation,STATE,0.24603174603174599,,HSP90 inhibitors → HSF1 targets
+observation,STATE,0.90841280508619204,,MEK inhibitors → MPAS
+observation,STATE,0.60158910102906504,,Topo/MDM2 inhibitors → G2/M
+observation,STATE,0.53739009397611504,,Topo/MDM2 inhibitors → p53 targets
+observation,STATE,0.52464021752105705,,mTOR inhibitors → ATF4 targets
+mean,PRnet,0.58228720407978773,0.11616150327617659,
+observation,PRnet,0.48091808009840797,,CDK inhibitors → E2F targets
+observation,PRnet,0.62108435545935547,,GR agonists → TSC22D3
+observation,PRnet,0.5355272023784925,,HDAC inhibitors → estrogen-early
+observation,PRnet,0.57093253968253965,,HMGCR inhibitors → SREBP2 targets
+observation,PRnet,0.8492063492063493,,HSP90 inhibitors → HSF1 targets
+observation,PRnet,0.55380877709506737,,MEK inhibitors → MPAS
+observation,PRnet,0.55130203080471896,,Topo/MDM2 inhibitors → G2/M
+observation,PRnet,0.63128852098386146,,Topo/MDM2 inhibitors → p53 targets
+observation,PRnet,0.4465169810092966,,mTOR inhibitors → ATF4 targets
+mean,MLP,0.51691237006151303,0.10965174950919999,
+observation,MLP,0.57856717792680901,,CDK inhibitors → E2F targets
+observation,MLP,0.55001202501202495,,GR agonists → TSC22D3
+observation,MLP,0.65592342448311802,,HDAC inhibitors → estrogen-early
+observation,MLP,0.42609126984126999,,HMGCR inhibitors → SREBP2 targets
+observation,MLP,0.35714285714285698,,HSP90 inhibitors → HSF1 targets
+observation,MLP,0.68349174347158204,,MEK inhibitors → MPAS
+observation,MLP,0.485562647726626,,Topo/MDM2 inhibitors → G2/M
+observation,MLP,0.42270300720121501,,Topo/MDM2 inhibitors → p53 targets
+observation,MLP,0.49271717774811202,,mTOR inhibitors → ATF4 targets
+mean,CMonge,0.52148022634972235,0.1149425100402566,
+observation,CMonge,0.53772885101010104,,CDK inhibitors → E2F targets
+observation,CMonge,0.5003336940836941,,GR agonists → TSC22D3
+observation,CMonge,0.5533526654922325,,HDAC inhibitors → estrogen-early
+observation,CMonge,0.56894841269841268,,HMGCR inhibitors → SREBP2 targets
+observation,CMonge,0.25396825396825401,,HSP90 inhibitors → HSF1 targets
+observation,CMonge,0.62887224782386075,,MEK inhibitors → MPAS
+observation,CMonge,0.5730113043733116,,Topo/MDM2 inhibitors → G2/M
+observation,CMonge,0.62624548307792027,,Topo/MDM2 inhibitors → p53 targets
+observation,CMonge,0.45086112461971412,,mTOR inhibitors → ATF4 targets
+mean,ExPO,0.50047699797554301,0.074437689571507495,
+observation,ExPO,0.59244608704137403,,CDK inhibitors → E2F targets
+observation,ExPO,0.40133177008177001,,GR agonists → TSC22D3
+observation,ExPO,0.55732843086756401,,HDAC inhibitors → estrogen-early
+observation,ExPO,0.43204365079365098,,HMGCR inhibitors → SREBP2 targets
+observation,ExPO,0.452380952380952,,HSP90 inhibitors → HSF1 targets
+observation,ExPO,0.52103601297149704,,MEK inhibitors → MPAS
+observation,ExPO,0.61357600152403002,,Topo/MDM2 inhibitors → G2/M
+observation,ExPO,0.48059890378438802,,Topo/MDM2 inhibitors → p53 targets
+observation,ExPO,0.45355117233465803,,mTOR inhibitors → ATF4 targets
+mean,Train Mean,0.49786761777413102,0.145894752671612,
+observation,Train Mean,0.59959123583611296,,CDK inhibitors → E2F targets
+observation,Train Mean,0.50863997113997095,,GR agonists → TSC22D3
+observation,Train Mean,0.517341521183734,,HDAC inhibitors → estrogen-early
+observation,Train Mean,0.55481150793650802,,HMGCR inhibitors → SREBP2 targets
+observation,Train Mean,0.14285714285714299,,HSP90 inhibitors → HSF1 targets
+observation,Train Mean,0.59579813108038904,,MEK inhibitors → MPAS
+observation,Train Mean,0.54306142798526302,,Topo/MDM2 inhibitors → G2/M
+observation,Train Mean,0.60492442560094895,,Topo/MDM2 inhibitors → p53 targets
+observation,Train Mean,0.41378319634710897,,mTOR inhibitors → ATF4 targets
+mean,ChemCPA,0.47188256077889901,0.1044528228900037,
+observation,ChemCPA,0.58862300182740757,,CDK inhibitors → E2F targets
+observation,ChemCPA,0.43160924723424721,,GR agonists → TSC22D3
+observation,ChemCPA,0.5221172796521053,,HDAC inhibitors → estrogen-early
+observation,ChemCPA,0.39831349206349209,,HMGCR inhibitors → SREBP2 targets
+observation,ChemCPA,0.3174603174603175,,HSP90 inhibitors → HSF1 targets
+observation,ChemCPA,0.62953095664789216,,MEK inhibitors → MPAS
+observation,ChemCPA,0.44419201616782261,,Topo/MDM2 inhibitors → G2/M
+observation,ChemCPA,0.54186913080282251,,Topo/MDM2 inhibitors → p53 targets
+observation,ChemCPA,0.37322760515398401,,mTOR inhibitors → ATF4 targets

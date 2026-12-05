@@ -1,0 +1,57 @@
+dataset,held_time_h,cohort,time_h,role
+Parse-Epi,32,Seen drugs,6,fit
+Parse-Epi,32,Seen drugs,24,fit
+Parse-Epi,32,Seen drugs,48,fit
+Parse-Epi,32,Seen drugs,32,held
+Parse-Epi,32,New drugs,6,new
+Parse-Epi,32,New drugs,24,new
+Parse-Epi,32,New drugs,48,new
+Parse-Epi,32,New drugs,32,double
+Parse-Epi,32,Control,6,control
+Parse-Epi,32,Control,24,control
+Parse-Epi,32,Control,48,control
+Parse-Epi,32,Control,32,control_b
+Parse-Epi,48,Seen drugs,6,fit
+Parse-Epi,48,Seen drugs,24,fit
+Parse-Epi,48,Seen drugs,32,fit
+Parse-Epi,48,Seen drugs,48,held
+Parse-Epi,48,New drugs,6,new
+Parse-Epi,48,New drugs,24,new
+Parse-Epi,48,New drugs,32,new
+Parse-Epi,48,New drugs,48,double
+Parse-Epi,48,Control,6,control
+Parse-Epi,48,Control,24,control
+Parse-Epi,48,Control,32,control
+Parse-Epi,48,Control,48,control_b
+dyngen-KO,,Seen TFs,8,fit
+dyngen-KO,,Seen TFs,24,fit
+dyngen-KO,,Seen TFs,40,fit
+dyngen-KO,,Seen TFs,56,fit
+dyngen-KO,,Seen TFs,72,fit
+dyngen-KO,,Seen TFs,16,held
+dyngen-KO,,Seen TFs,32,held
+dyngen-KO,,Seen TFs,48,held
+dyngen-KO,,Seen TFs,64,held
+dyngen-KO,,Seen TFs,80,held
+dyngen-KO,,Seen TFs,88,held
+dyngen-KO,,Seen TFs,96,held
+dyngen-KO,,New TFs,0,start
+dyngen-KO,,New TFs,16,double
+dyngen-KO,,New TFs,32,double
+dyngen-KO,,New TFs,48,double
+dyngen-KO,,New TFs,64,double
+dyngen-KO,,New TFs,80,double
+dyngen-KO,,New TFs,88,double
+dyngen-KO,,New TFs,96,double
+dyngen-KO,,Control,8,control
+dyngen-KO,,Control,24,control
+dyngen-KO,,Control,40,control
+dyngen-KO,,Control,56,control
+dyngen-KO,,Control,72,control
+dyngen-KO,,Control,16,control_b
+dyngen-KO,,Control,32,control_b
+dyngen-KO,,Control,48,control_b
+dyngen-KO,,Control,64,control_b
+dyngen-KO,,Control,80,control_b
+dyngen-KO,,Control,88,control_b
+dyngen-KO,,Control,96,control_b

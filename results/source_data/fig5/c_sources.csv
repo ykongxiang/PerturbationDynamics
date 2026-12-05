@@ -1,0 +1,12 @@
+drug,cell_line,time_start_h,time_end_h,programme,flow_type,source,flow,collectri_supported
+doxorubicin,A549,32,32,G2M_CHECKPOINT,incoming_programme,TIMM9,0.075195878744125297,False
+doxorubicin,A549,32,32,G2M_CHECKPOINT,incoming_programme,RGS2,-0.065403439104556996,False
+doxorubicin,A549,32,32,G2M_CHECKPOINT,incoming_programme,GADD45A,-0.044562593102455098,False
+doxorubicin,A549,32,32,G2M_CHECKPOINT,incoming_programme,HSPA1A,-0.0332504957914352,False
+doxorubicin,A549,32,32,G2M_CHECKPOINT,incoming_programme,BRCA1,-0.0304846409708261,True
+nutlin-3,MCF7,6,24,P53_PATHWAY,integrated_outgoing,MAT2A,0.0054155551193381,
+nutlin-3,MCF7,6,24,P53_PATHWAY,integrated_outgoing,CDKN1A,0.0050656977159831999,
+nutlin-3,MCF7,6,24,P53_PATHWAY,integrated_outgoing,GATA2,-0.0050541549343918,
+nutlin-3,MCF7,6,24,P53_PATHWAY,integrated_outgoing,TIPARP,0.0038612255081447999,
+nutlin-3,MCF7,6,24,P53_PATHWAY,integrated_outgoing,TSEN2,0.0037486969675711002,
+nutlin-3,MCF7,6,24,P53_PATHWAY,integrated_outgoing,AURKA,0.0035125420285933998,

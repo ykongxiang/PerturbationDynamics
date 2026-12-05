@@ -1,0 +1,19 @@
+dataset,held_time_h,cohort,time_h,role
+L1000,24,Seen drugs,6,fit
+L1000,24,Seen drugs,48,fit
+L1000,24,Seen drugs,24,held
+L1000,24,New drugs,6,new
+L1000,24,New drugs,48,new
+L1000,24,New drugs,24,double
+L1000,24,Control,6,control
+L1000,24,Control,48,control
+L1000,24,Control,24,control_b
+L1000,48,Seen drugs,6,fit
+L1000,48,Seen drugs,24,fit
+L1000,48,Seen drugs,48,held
+L1000,48,New drugs,6,new
+L1000,48,New drugs,24,new
+L1000,48,New drugs,48,double
+L1000,48,Control,6,control
+L1000,48,Control,24,control
+L1000,48,Control,48,control_b
